@@ -101,4 +101,4 @@ Many webcams clamp black to zero by default, so a dark frame is all zeros and no
 
 ## Credits
 
-Built by [@awelton85](https://github.com/awelton85) together with Claude (Anthropic), which wrote the code. Classification follows the DECO project: Meehan et al. 2017, "The particle detector in your pocket".
+Built by [@awelton85](https://github.com/awelton85) together with Claude (Anthropic), which wrote the code. Classification follows the DECO (Distributed Electronic Cosmic-ray Observatory) project, Meehan et al. 2017.
